@@ -1014,12 +1014,14 @@ CSS类由「rt侧像素宽度 ÷ rb侧像素宽度」的比率（ratio）决定�
   de       = 的;从        ※ 兼有所有·所属「的」与起点「从」两义
   el       = 出于
   en       = 里
+             en 后的宾格可表示变化的结果，如 transformiĝi en rimedon（变成一种手段）。
   por      = 为，给
   ke       = （从<br>句）
   per      = 用              ※ 手段「用~」之意。注意与原因的 pro 混同
   pri      = 关于
   inter    = 之间
   kun      = 与…一起
+             比较或一致的对象也用 kun 表示，如 komparebla kun A（可与 A 相比较）、koincidi kun A（与 A 一致）。
   nur      = 仅仅
   aŭ       = 或
   ĉi       = 近接          ※ 实际文件中用「近接」（指示近处的标记）
